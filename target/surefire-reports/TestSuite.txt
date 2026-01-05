@@ -1,0 +1,9 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 7, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 7.018 s <<< FAILURE! -- in TestSuite
+runners.UITestRunner.runScenario["Successful login with valid credentials", "Login functionality"](1) -- Time elapsed: 0.012 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "String.equalsIgnoreCase(String)" because "browser" is null
+	at utils.DriverFactory.initDriver(DriverFactory.java:15)
+	at hooks.Hooks.setUpUI(Hooks.java:19)
+

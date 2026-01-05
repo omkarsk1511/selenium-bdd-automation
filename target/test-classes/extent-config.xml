@@ -1,0 +1,6 @@
+<extentreports>
+  <theme>standard</theme>
+  <documentTitle>Automation Report</documentTitle>
+  <reportName>Selenium BDD Automation</reportName>
+  <timeStampFormat>dd-MM-yyyy HH:mm:ss</timeStampFormat>
+</extentreports>
