@@ -1,0 +1,17 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="Automation Suite" parallel="false">
+
+    <test name="UI Tests">
+        <classes>
+            <class name="runners.UiTestRunner"/>
+        </classes>
+    </test>
+
+    <test name="API Tests">
+        <classes>
+            <class name="runners.ApiTestRunner"/>
+        </classes>
+    </test>
+
+</suite>
