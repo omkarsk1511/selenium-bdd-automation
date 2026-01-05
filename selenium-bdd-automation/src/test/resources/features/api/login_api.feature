@@ -9,3 +9,7 @@ Feature: Login API Validation
   @gitTest
   Scenario: Dummy test for Git
     Given I open application
+
+  @gitTest
+  Scenario: Dummy test for Git
+    Given I open application
